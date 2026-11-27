@@ -43,60 +43,44 @@
 
     1.4. "You" means any individual, organization, company, government entity,
          or other person or legal entity exercising permissions under this
-         license, including through the operation or use of artificial
-         intelligence systems.
+         license.
 
     1.5. "Derivative Work" means a modification, adaptation, transformation, or
          other work based upon the original Work, to the extent recognized by
          applicable copyright law.
 
     1.6. "Contribution" means any original work of authorship, modification,
-         addition, or other material intentionally submitted to the Work by
-         a Contributor for inclusion or incorporation into the Work.
+         addition, or other material intentionally submitted to the Work by a
+         Contributor for inclusion or incorporation into the Work.
+
+         A Contribution is made available under this license when its
+         Contributor intentionally submits it for inclusion in the Work
+         under the terms of this license.
 
 
                       CLAUSE 2: COPYRIGHT DEDICATION AND FALLBACK
 
-    The Releasor intends to relinquish all copyright and related rights
-    they may hold in the Work and hereby dedicates those rights to the
-    public domain to the fullest extent permitted by applicable law.
+    The Releasor hereby dedicates all copyright and related rights
+    they hold in the Work to the public domain to the fullest extent
+    permitted by applicable law.
 
     Each Contributor who makes a Contribution available under this license
-    likewise intends to relinquish all copyright and related rights they
-    may hold in that Contribution and dedicates those rights to the public
-    domain to the fullest extent permitted by applicable law.
-
-    This dedication is the primary and intended legal effect of this
-    license. Where the dedication is legally effective, the Work and
-    Contributions shall be treated as public domain material to the
-    fullest extent permitted by applicable law.
+    likewise hereby dedicates all copyright and related rights they hold
+    in that Contribution to the public domain to the fullest extent
+    permitted by applicable law.
 
     Where, and only to the extent that, a dedication is ineffective,
-    unenforceable, or legally unavailable, the Releasor and each
-    applicable Contributor grant You a perpetual, worldwide, royalty-free,
+    unenforceable, or legally unavailable, the Releasor and each such
+    Contributor grant You a perpetual, worldwide, royalty-free,
     non-exclusive, transferable, sublicensable, and irrevocable license
-    to use, reproduce, modify, adapt, distribute, publish, perform,
-    display, make available, and otherwise exploit the Work and their
-    respective Contributions for any purpose.
-
-    The fallback license shall impose no obligation to provide attribution,
-    acknowledgment, payment, notification, registration, approval,
-    source code, or distribution under the same or any particular terms,
-    except to the extent a requirement cannot legally be excluded.
-
-    The fallback license applies independently to each right and each
-    portion of the Work for which the public domain dedication is
-    ineffective or unavailable. An ineffective portion of the dedication
-    shall not invalidate the dedication or fallback permissions applicable
-    to any other portion.
+    to use, reproduce, modify, adapt, distribute, publish, and otherwise
+    exploit the Work and their respective Contributions for any purpose,
+    without conditions beyond those that cannot legally be excluded.
 
     You may exercise these rights without obtaining further permission
-    from the Releasor or any applicable Contributor. No prior notice,
+    from the Releasor or any such Contributor. No prior notice,
     notification, approval, acknowledgment, or other communication
     is required.
-
-    Nothing in this clause grants rights that the Releasor or a
-    Contributor does not own or have legal authority to grant.
 
 
                             CLAUSE 3: PATENT RIGHTS
@@ -108,12 +92,12 @@
     claims owned or controlled by the Releasor that are necessarily
     infringed by the Work as originally distributed by the Releasor.
 
-    Each Contributor hereby grants You a perpetual, worldwide,
-    non-exclusive, no-charge, royalty-free, and irrevocable patent license
-    to make, have made, use, offer to sell, sell, import, and otherwise
-    transfer their respective Contributions, where such license applies
-    only to those patent claims owned or controlled by that Contributor
-    that are necessarily infringed by:
+    Each Contributor hereby grants You a perpetual, worldwide, non-exclusive,
+    no-charge, royalty-free, and irrevocable patent license to make, have
+    made, use, offer to sell, sell, import, and otherwise transfer their
+    respective Contributions, where such license applies only to those
+    patent claims owned or controlled by that Contributor that are
+    necessarily infringed by:
 
         (a) that Contributor's Contribution alone; or
 
@@ -197,16 +181,15 @@
     purposes.
 
     Each recipient of the Work automatically receives the permissions
-    established under Clause 2 from the Releasor and applicable
+    granted under this license from the Releasor and applicable
     Contributors. No separate agreement, registration, or acceptance
     procedure is required to receive those permissions.
 
     You may distribute Your modifications and Derivative Works under
     terms of Your choice, provided that You have the necessary rights
-    to do so. However, You may not impose additional restrictions that
-    purport to limit the rights recipients independently receive under
-    this license in the original Work or any portions of the Work
-    covered by the dedication or fallback license.
+    to do so. However, You may not impose additional restrictions on
+    the rights granted by this license to recipients of the original
+    Work or any portions of the Work that remain subject to this license.
 
     Nothing in this license requires You to publish, disclose, or
     distribute Your modifications or Derivative Works.
@@ -366,29 +349,35 @@
     We're simply asking You not to make us regret it.
 
 
-                    CLAUSE 12: PERMANENCE AND NO REVOCATION
+                      CLAUSE 12: PERMANENCE AND NO REVOCATION
 
-    The public domain dedication established under Clause 2 is intended
-    to be permanent and irrevocable to the fullest extent permitted
-    by applicable law.
+    12.1. Permanent and Irrevocable Rights
 
-    The fallback permissions established under Clause 2 are perpetual
-    and irrevocable. They shall not be withdrawn, revoked, restricted,
-    or otherwise invalidated by the Releasor or any applicable
-    Contributor after being granted.
+    The public domain dedication and fallback permissions established
+    under Clause 2 are intended to be permanent and irrevocable.
 
-    No subsequent change of ownership, licensing preference, personal
-    disagreement, or unilateral decision shall invalidate permissions
-    already granted under this license.
+    To the fullest extent permitted by applicable law, the Releasor
+    and each Contributor may not withdraw, revoke, restrict, or
+    otherwise invalidate the dedication or permissions they have
+    granted under this license.
 
-    Where applicable law does not recognize an irrevocable dedication,
-    the fallback permissions shall continue to apply to the fullest
-    extent legally available.
+    12.2. No Subsequent Revocation
 
-    Nothing in this section prevents a person from releasing additional
-    versions of the Work under different terms. Any such release shall
-    not revoke or restrict the permissions already granted under this
-    license.
+    No subsequent change of ownership, licensing preference,
+    personal disagreement, or unilateral decision shall invalidate
+    the dedication or permissions previously granted under this license.
+
+    The Releasor may issue additional versions of this license or
+    make the Work available under other terms. Doing so shall not
+    revoke, restrict, or invalidate permissions already granted
+    under this version.
+
+    12.3. Historical Authorship
+
+    Historical authorship may be acknowledged as a matter of fact
+    but shall not establish continuing copyright ownership or
+    exclusive control over rights dedicated or licensed under
+    this license.
 
 
                  CLAUSE 13: APPLICABLE LAW AND SEVERABILITY
@@ -416,8 +405,9 @@
                 CLAUSE 14: NO ENDORSEMENT OR TRADEMARK LICENSE
 
     Nothing in this license grants You permission to use the Releasor's
-    or Contributors' names, trademarks, service marks, logos, or other
-    branding to suggest endorsement, sponsorship, or affiliation.
+    or Contributors' names, trademarks, service marks, logos,
+    or other branding to suggest endorsement, sponsorship, or
+    affiliation.
 
     You may accurately identify the origin of the Work and describe
     Your modifications.
@@ -428,14 +418,15 @@
 
                          CLAUSE 15: FINAL DECLARATION
 
-    This license records the Releasor's intention to relinquish
-    copyright and related rights in the Work to the fullest extent
-    legally possible, with unrestricted fallback permissions
+    By using, copying, modifying, distributing, or otherwise exercising
+    rights in this Work, You acknowledge that the Releasor has
+    intentionally chosen to relinquish rights in the Work to the fullest
+    extent legally possible, with unrestricted fallback permissions
     where complete relinquishment is not legally available.
 
     There are no hidden fees, mandatory subscriptions, surprise
-    royalties, or unnecessary obligations. The rights established
-    under this license are governed solely by its express terms:
+    royalties, or unnecessary obligations. The rights granted under
+    this license are governed solely by its express terms:
 
                          DO WHATEVER THE FUCK YOU WANT.
 
@@ -450,6 +441,7 @@
 
     No lawyers were intentionally harmed in the writing of this license.
     Some may, however, experience mild discomfort.
+
 
                            HOW TO APPLY THIS LICENSE
 
